@@ -1,0 +1,35 @@
+{
+	"info": {
+		"_postman_id": "36b15005-0bcf-4827-8883-c23db43006d0",
+		"name": "Proof_of_concept",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39187798"
+	},
+	"item": [
+		{
+			"name": "GET Echo",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://postman-echo.com/get?foo=bar",
+					"protocol": "https",
+					"host": [
+						"postman-echo",
+						"com"
+					],
+					"path": [
+						"get"
+					],
+					"query": [
+						{
+							"key": "foo",
+							"value": "bar"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
